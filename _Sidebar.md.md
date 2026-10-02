@@ -19,4 +19,4 @@
 
 <br>
 
-<a href="https://github.com/neavnvpv/purrfect-deadline/wiki/Home">🏠 Домашняя</a>
+<a href="https://github.com/neavnvpv/purrfect-deadline/wiki/%D0%94%D0%BE%D0%BC%D0%B8%D0%BA">🏠 Домашняя</a>
